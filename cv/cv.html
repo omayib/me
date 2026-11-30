@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arif Akbarul Huda – CV</title>
+<!-- Source for downloads/Arif-Akbarul-Huda-CV.pdf. Rebuild with: bash cv/build.sh -->
+<style>
+  @page { size: A4; margin: 14mm 16mm 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Lato", "Noto Sans", Arial, sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1d2430; margin: 0; }
+  a { color: #1f4fb8; text-decoration: none; }
+  header { border-bottom: 2px solid #1f4fb8; padding-bottom: 6px; margin-bottom: 8px; }
+  h1 { font-size: 21pt; margin: 0; letter-spacing: .2px; }
+  .headline { font-size: 11.5pt; font-weight: 600; color: #1f4fb8; margin: 1px 0 4px; }
+  .contact { font-size: 8.8pt; color: #3a4556; }
+  .contact span + span::before { content: "·"; margin: 0 6px; color: #8a94a6; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.2px; color: #1f4fb8; margin: 11px 0 4px; border-bottom: 1px solid #d5dbe6; padding-bottom: 2px; }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 5px; padding-left: 15px; }
+  li { margin: 0 0 2px; }
+  .item { margin-bottom: 6px; break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: 700; }
+  .meta { color: #5a6578; font-size: 8.8pt; white-space: nowrap; }
+  .sub { color: #3a4556; font-style: italic; }
+  .stack { color: #5a6578; font-size: 8.6pt; }
+  table.skills { border-collapse: collapse; width: 100%; }
+  table.skills td { padding: 1.5px 0; vertical-align: top; }
+  table.skills td:first-child { font-weight: 700; width: 30mm; padding-right: 8px; }
+  .small { font-size: 8.8pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Arif Akbarul Huda</h1>
+  <div class="headline">AI Engineer · Music AI &amp; Agentic Automation</div>
+  <div class="contact">
+    <span>Yogyakarta, Indonesia (UTC+7) · open to remote &amp; international roles</span>
+  </div>
+  <div class="contact">
+    <span><a href="mailto:omayib@gmail.com">omayib@gmail.com</a></span><span><a href="https://arifakbarulhuda.net">arifakbarulhuda.net</a></span><span><a href="https://www.linkedin.com/in/akbarul/">linkedin.com/in/akbarul</a></span><span><a href="https://github.com/omayib">github.com/omayib</a></span><span><a href="https://huggingface.co/omayib">huggingface.co/omayib</a></span>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p>AI engineer with 13 years of shipping software: native Android and iOS at Qiscus, then co-founder and CTO of a funded startup, now focused on music AI and LLM-based automation. I fine-tune and ship models end to end, from data collection and leak-free evaluation to automated retraining and public releases, and build RAG and agentic systems for real workflows. Doctoral researcher in Deep Learning for Music (Universitas Gadjah Mada) and practising musician.</p>
+
+<h2>Selected Projects</h2>
+
+<div class="item">
+  <div class="row"><span><span class="title">LLM-Chiptune</span> · <span class="sub">music LLM fine-tuning</span></span><span class="meta"><a href="https://huggingface.co/omayib/Llama-3.2-1B-Chiptune-MIDI">Hugging Face</a></span></div>
+  <ul>
+    <li>Fine-tuned MIDI-LLM (Llama 3.2 1B extended for MIDI tokens) with LoRA to generate chiptune game music from text prompts.</li>
+    <li>Evaluated with objective musical-feature comparisons and listening tests, which confirmed stylistic transfer despite modest training metrics; released the model publicly.</li>
+  </ul>
+  <div class="stack">Python · PyTorch · Hugging Face Transformers · PEFT/LoRA · MIDI</div>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Tralala-Trilili</span> · <span class="sub">end-to-end ML with MLOps</span></span><span class="meta"><a href="https://tralala-trilili.streamlit.app">Live app</a> · <a href="https://huggingface.co/omayib/tralala-trilili">Model</a></span></div>
+  <ul>
+    <li>Built a 1,260-song dataset from daily Spotify Indonesia charts and LRCLIB lyrics to predict lyric popularity and explain which words drive it.</li>
+    <li>Benchmarked seven methods under a leak-free protocol (SVM + SMOTE to fine-tuned IndoBERT); production TF-IDF + class-weighted Logistic Regression reaches 0.45 macro-F1, about 2× the baseline.</li>
+    <li>GitHub Actions retrains daily and publishes to Hugging Face only after a validation gate; the Streamlit app serves the latest model without redeploying.</li>
+  </ul>
+  <div class="stack">Python · scikit-learn · IndoBERT · GitHub Actions · Hugging Face Hub · Streamlit · web scraping</div>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Crafting Beat</span> · <span class="sub">generative game-music engine · founder &amp; AI engineer</span></span><span class="meta"><a href="https://omayib.github.io/BeatCraft">Product site</a></span></div>
+  <ul>
+    <li>Wrote a music engine from scratch in Python on pre-trained Transformer and BERT models, packaged and distributed on PyPI.</li>
+  </ul>
+  <div class="stack">Python · Transformers · BERT · PyPI</div>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Hizara Chat Agent</span> · <span class="sub">RAG product · founder &amp; AI engineer</span></span><span class="meta"><a href="https://omayib.github.io/zara/">Product site</a></span></div>
+  <ul>
+    <li>Built a Retrieval-Augmented Generation plugin for WordPress in PHP that answers visitor questions from a site's own content, with configurable model APIs.</li>
+  </ul>
+  <div class="stack">RAG · LLM APIs · PHP · WordPress</div>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Hybrid Agentic Workflow</span> · <span class="sub">multi-model orchestration</span></span></div>
+  <ul>
+    <li>Agent system that routes heavy reasoning to DeepSeek via API and keeps private operations tasks (POS monitoring, FTP deployment, GitHub hooks) on local Llama 3, Qwen and Gemma models through Ollama.</li>
+  </ul>
+  <div class="stack">AI agents · Ollama · DeepSeek API · local LLMs · Python</div>
+</div>
+
+<h2>Experience</h2>
+
+<div class="item">
+  <div class="row"><span><span class="title">Assistant Professor</span>, Universitas Amikom Yogyakarta</span><span class="meta">2021 – present</span></div>
+  <ul>
+    <li>Teach Artificial Intelligence, Mixed Reality, and Digipreneurship.</li>
+    <li>Lead a national research grant on multi-agent adaptive generative music for game production (2024); co-author research on melody generation, song popularity prediction, and gamelan source separation.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Department Secretary</span>, Universitas Amikom Yogyakarta</span><span class="meta">2021 – 2025</span></div>
+  <ul>
+    <li>Ran department operations with OKRs and data-driven decision-making.</li>
+    <li>Automated administration with Google Apps Script and AI: multi-stakeholder approvals, credit-conversion grade claims, QR-code document approval, personalized mailers, and a digital thesis logbook.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Director of Incubation</span>, ABP Startup Incubator</span><span class="meta">2018 – present</span></div>
+  <ul>
+    <li>Coach early-stage startups on technology infrastructure and fundraising; 10+ coached startups raised IDR 200–500M (≈ USD 13–32K) each.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Co-founder &amp; CTO</span>, Hepicar</span><span class="meta">2018 – 2021</span></div>
+  <ul>
+    <li>Built the MVP across Android, iOS, and a web dashboard; led 3–10 engineers with Scrum.</li>
+    <li>Pitched to investors and closed an IDR 3B (≈ USD 200K) investment.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row"><span><span class="title">Software Engineer</span>, Qiscus</span><span class="meta">2013 – 2018</span></div>
+  <ul>
+    <li>Built Android and iOS apps with clean architecture in cross-functional Scrum teams.</li>
+  </ul>
+</div>
+
+<h2>Technical Skills</h2>
+<table class="skills">
+  <tr><td>Music &amp; audio AI</td><td>Symbolic music generation (MIDI, ABC notation), LLM fine-tuning for music, source separation, musical-feature evaluation and listening tests</td></tr>
+  <tr><td>LLMs &amp; agents</td><td>RAG, multi-model routing (cloud + local), Ollama, Llama / Qwen / Gemma, DeepSeek API, tool-integrated agents</td></tr>
+  <tr><td>ML &amp; NLP</td><td>PyTorch, TensorFlow/Keras, Hugging Face Transformers, PEFT/LoRA, IndoBERT, scikit-learn, class imbalance, leak-free evaluation</td></tr>
+  <tr><td>MLOps</td><td>GitHub Actions retraining, validation-gated releases to Hugging Face Hub, Streamlit, PyPI packaging, scraping pipelines</td></tr>
+  <tr><td>Software</td><td>Python, PHP, native Android and iOS, Flutter, clean architecture, Scrum</td></tr>
+</table>
+
+<h2>Education</h2>
+<div class="item">
+  <div class="row"><span><span class="title">Ph.D. in Computer Science</span> (in progress), Universitas Gadjah Mada · Deep Learning for Music</span><span class="meta">2025 – present</span></div>
+  <div class="row"><span><span class="title">M.Eng. in Information Technology</span>, Universitas Gadjah Mada</span><span class="meta">2015</span></div>
+  <div class="row"><span><span class="title">B.Sc. in Electronics and Instrumentation</span>, Universitas Gadjah Mada</span><span class="meta">2011</span></div>
+</div>
+
+<h2>Selected Publications &amp; Talks</h2>
+<ul class="small">
+  <li>Dhiaulhaq, M., <b>Huda, A. A.</b>, &amp; Hadinegoro, A. (2025). Logits processing in Transformers for generating ABC-notation melodies in indie game development. <i>BITS</i>, 6(4). <a href="https://doi.org/10.47065/bits.v6i4.6642">doi:10.47065/bits.v6i4.6642</a> (in Indonesian)</li>
+  <li>Lubis, Q. L. A., &amp; <b>Huda, A. A.</b> (2025). Implementation of SVM algorithm to predict song popularity based on sentiment analysis of lyrics. <i>JAIC</i>, 9(2), 265–272. <a href="https://doi.org/10.30871/jaic.v9i2.8978">doi:10.30871/jaic.v9i2.8978</a></li>
+  <li>Amrullah, A., Wiratama, B., &amp; <b>Huda, A. A.</b> (2023). Performance analysis of deep neural network based gamelan musical instruments separation. <i>IEEE ICOIACT</i>, 338–342. <a href="https://doi.org/10.1109/ICOIACT59844.2023.10455860">doi:10.1109/ICOIACT59844.2023.10455860</a></li>
+  <li>Speaker, Python Conference Yogyakarta (Dec 2026) and Google DevFest Yogyakarta (Nov 2026) on teaching LLMs music and building generative music models.</li>
+  <li>Author of four books in Indonesian, three on programming (Android, object-oriented programming); full list at <a href="https://arifakbarulhuda.net/#publications">arifakbarulhuda.net</a>.</li>
+</ul>
+
+<h2>Grants</h2>
+<ul class="small">
+  <li>Multi-Agent Platform-as-a-Service for Adaptive Generative Music in Game Production. Early-Career Lecturer Research grant, Kemdiktisaintek, 2024.</li>
+  <li>Doctoral Scholarship, BPDDI, Kemdiktisaintek, 2025.</li>
+</ul>
+
+</body>
+</html>

@@ -6,7 +6,7 @@ I'm a doctoral researcher in Deep Learning for Music at Universitas Gadjah Mada,
 
 <p class="my-4">
 <a href="#projects" class="btn btn-primary me-2 mb-2"><i class="bi bi-rocket-takeoff"></i> View projects</a>
-<a href="#" class="btn btn-outline-primary me-2 mb-2" data-cv-trigger><i class="bi bi-file-earmark-pdf"></i> Download CV</a>
+<a href="downloads/Arif-Akbarul-Huda-CV.pdf" class="btn btn-outline-primary me-2 mb-2" target="_blank"><i class="bi bi-file-earmark-pdf"></i> Download CV</a>
 <a href="mailto:omayib@gmail.com" class="btn btn-outline-primary mb-2"><i class="bi bi-envelope"></i> omayib@gmail.com</a>
 </p>
 

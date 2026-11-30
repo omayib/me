@@ -29,14 +29,6 @@ window.addEventListener('DOMContentLoaded', event => {
 
     updateActivityStatus();
 
-    // Extra CV buttons in the page body reuse the navbar CV toggle
-    document.querySelectorAll('[data-cv-trigger]').forEach(el => {
-        el.addEventListener('click', e => {
-            e.preventDefault();
-            document.getElementById('cv-toggle-btn').click();
-        });
-    });
-
 }); 
 
 
