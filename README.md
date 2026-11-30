@@ -1,4 +1,14 @@
 
+## Editing content
+
+Page content lives in `contents/*.md` and `contents/config.yml`. After editing, run:
+
+```bash
+node scripts/build.js
+```
+
+This renders the content straight into `index.html`, so the page is readable without JavaScript (search engines, link previews, AI tools). The *Build page from contents* GitHub Action also runs it on every push to `master` that touches `contents/`.
+
 ## Features
 
 ### CV Conversion & Print Optimization

@@ -1,0 +1,4 @@
+- **Doctoral Scholarship**, BPDDI, Ministry of Higher Education, Science and Technology (Kemdiktisaintek), 2025.
+- **Eye Tracking for UX Validation: Linking Visual Attention Metrics to Questionnaire-Based UX Assessments.** Regular Fundamental Research grant, Kemdiktisaintek, 2025.
+- **Multi-Agent Platform-as-a-Service for Adaptive Generative Music in Game Production.** Early-Career Lecturer Research grant, Kemdiktisaintek, 2024.
+- **Integrated Waste-to-Fuel Technology for Triharjo Village, Sleman, Yogyakarta.** Regional Community Empowerment grant, Kemdiktisaintek, 2024.

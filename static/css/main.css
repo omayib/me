@@ -123,3 +123,14 @@ section .main-body{
 }
 
 
+
+/* Technical expertise table */
+#skills-md table { width: 100%; border-collapse: collapse; }
+#skills-md th, #skills-md td { padding: .6rem .75rem; border-bottom: 1px solid rgba(0,0,0,.1); vertical-align: top; text-align: left; }
+#skills-md td:first-child { white-space: nowrap; width: 1%; }
+@media (max-width: 576px) { #skills-md td:first-child { white-space: normal; } }
+
+/* Project cards */
+.project h3 .text-muted { font-size: .9em; }
+.project p { margin-bottom: .5rem; }
+.project-stack .badge { font-weight: 500; margin-bottom: .25rem; }
